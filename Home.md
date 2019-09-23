@@ -1,1 +1,10 @@
-Welcome to the PoshArm-Deployment wiki!
+PoshArm-Deployment is a perfect hybrid between ARM Templates and Azure PowerShell. It leverage those 2 technologies to deliver a powerful development experience.
+
+| |PoshArm-Deployment|ArmTemplate|Azure PowerShell|
+|---|---|---|---|
+|Powerful settings management|✔️|❌|❌|
+|Conventions over configuration|✔️|❌|❌|
+|DSC (Desired State Configuration|✔️|✔️|❌|
+|Conditional\Complex logic|✔️|❌|✔️|
+|Integration with existing PowerShell scripts|✔️|❌|✔️|
+
