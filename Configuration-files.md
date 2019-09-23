@@ -36,6 +36,9 @@ Context is a value that is optional and will be used in resource name is defined
 ### Version
 Version is part of the hash that is appended on every resource name. This behavior is intended to enable blue/green deployment. Changing the version number will effectively create new resource names and enable you to deploy resources side by side before switching to the new resources.
 
+### Properties
+This is where you can add you custom configuration values.
+
 # Configuration per environment
 Configuration files are hierarchical, meaning `ScriptConfiguration.json` is loaded first and then `ScriptConfiguration.[env].json` is loaded on top of it overriding values when needed. Lastly, `ScriptConfiguration.[env].override.json` is loaded on top of everything. This means, every settings that is shared between all environments should be put in `ScriptConfiguration.json` and then only overrides needs to be added to `ScriptConfiguration.[env].json` files which reduce greatly the repetition of values between configuration and makes it way more intuitive to maintain.
 
